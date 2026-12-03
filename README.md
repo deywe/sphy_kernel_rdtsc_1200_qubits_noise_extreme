@@ -53,7 +53,7 @@ $$\bar{S}(k) = 1 - \epsilon_0 + \delta_S\,\mathcal{U}_1(k), \qquad \mathcal{R}_{
 
 Each frame $k$ is chained via `SHA-512` starting from seed $H_{-1} = \text{"0"}^{128}$:
 
-$$H_k = \operatorname{SHA-512}\!\left(H_{k-1} \,\Vert{}\, k \,\Vert{}\, \Delta C_k \,\Vert{}\, t_k \,\Vert{}\, p_{\text{noise}} \,\Vert{}\, \bar{S}(k) \,\Vert{}\, \mathcal{B}(k) \,\Vert{}\, \mathcal{R}_{\mathcal{H}}(k)\right)$$
+$$H_k = \mathrm{SHA\text{-}512}\!\left(H_{k-1} \,\|\, k \,\|\, \Delta C_k \,\|\, t_k \,\|\, p_{\text{noise}} \,\|\, \bar{S}(k) \,\|\, \mathcal{B}(k) \,\|\, \mathcal{R}_{\mathcal{H}}(k)\right)$$
 
 where $\Delta C_k$ is the `RDTSC` cycle delta and $\mathcal{B}(k)$ is the CHSH analyzer readout ($\approx 2\sqrt{2}$).
 
